@@ -1,0 +1,13 @@
+package javabasic;
+
+import java.util.Scanner;
+
+public class ComputingLoanPayment {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+        
+        
+        
+    }
+    
+}
